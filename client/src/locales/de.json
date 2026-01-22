@@ -1,0 +1,114 @@
+{
+  "app": { "tagline": "Verfolge deinen Cashflow" },
+  "common": {
+    "loading": "Lädt...",
+    "pleaseWait": "Bitte warten...",
+    "somethingWentWrong": "Etwas ist schiefgelaufen. Bitte versuche es erneut.",
+    "other": "Sonstiges"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "addTransactions": "Transaktionen hinzufügen",
+    "budgets": "Budgets",
+    "setBudgets": "Budgets festlegen",
+    "transactions": "Transaktionen",
+    "menu": "Menü"
+  },
+  "auth": {
+    "login": "Anmelden",
+    "loginTitle": "Melde dich bei deinem Konto an",
+    "createAccount": "Konto erstellen",
+    "createYourAccount": "Erstelle dein Konto",
+    "signUp": "Registrieren",
+    "fullName": "Vollständiger Name",
+    "email": "E-Mail-Adresse",
+    "password": "Passwort",
+    "alreadyHaveAccount": "Hast du schon ein Konto?",
+    "dontHaveAccount": "Noch kein Konto?",
+    "loginHere": "Hier anmelden",
+    "logout": "Abmelden",
+    "notSignedIn": "Nicht angemeldet",
+    "signedInAs": "Angemeldet als"
+  },
+   "common": { "noDataTitle": "Noch keine Daten" },
+  "dashboard": {
+    "totalBalance": "Gesamtsaldo",
+    "monthlyIncome": "Monatliche Einnahmen",
+    "monthlyExpenses": "Monatliche Ausgaben",
+    "savingsRate": "Sparquote",
+    "incomeVsExpenses": "Einnahmen vs. Ausgaben",
+    "title": "Dashboard",
+    "subtitle": "Überblick über deine Finanzen",
+    "addFirstTransaction": "Transaktion hinzufügen",
+    "emptyTitle": "Starte mit deinem Finanz-Tracking",
+    "emptyDesc": "Füge deine erste Transaktion hinzu, um Statistiken und Diagramme zu sehen.",
+    "noYearData": "Noch keine Jahresübersicht. Füge Transaktionen hinzu, um Diagramme zu erstellen.",
+    "noCategoryData": "Noch keine Kategorien-Übersicht. Füge Ausgaben hinzu, um die Verteilung zu sehen."
+  },
+  "transactions": {
+    "addTransactions": "Transaktionen hinzufügen",
+    "type": "Typ",
+    "amount": "Betrag",
+    "category": "Kategorie",
+    "description": "Beschreibung",
+    "descriptionPlaceholder": "Transaktionsbeschreibung",
+    "selectCategory": "Kategorie auswählen...",
+    "searchPlaceholder": "Transaktionen suchen...",
+    "filter": "Transaktionen filtern",
+    "allTypes": "Alle Typen",
+    "income": "Einnahme",
+    "expense": "Ausgabe",
+    "add": "Hinzufügen",
+    "history": "Transaktionsverlauf",
+    "empty": "Keine Transaktionen gefunden.",
+    "sortDate": "Datum",
+    "sortAmount": "Betrag",
+    "exportCsv": "CSV exportieren",
+    "reset": "Zurücksetzen",
+    "results": "Ergebnisse",
+    "allCategories": "Alle Kategorien",
+    "page": "Seite",
+    "first": "Erste",
+    "prev": "Zurück",
+    "next": "Weiter",
+    "last": "Letzte",
+    "emptyHint": "Passe die Filter an oder füge eine neue Transaktion hinzu.",
+    "insightsSubtitle": "Monatliche Übersicht",
+    "categoriesSubtitle": "Verteilung nach Kategorie"
+  },
+  "budgets": {
+    "totalBudget": "Gesamtbudget",
+    "totalSpent": "Insgesamt ausgegeben",
+    "remaining": "Verbleibend",
+    "categoriesTitle": "Budget-Kategorien",
+    "expenseCategoriesTitle": "Ausgabenkategorien",
+    "setMonthlyBudget": "Monatsbudget festlegen",
+    "monthlyBudget": "Monatsbudget",
+    "setBudget": "Budget festlegen",
+    "monthlyBudgets": "Monatsbudgets"
+  },
+  "validation": {
+    "selectCategoryAndBudget": "Bitte wähle eine Kategorie und gib ein Budget ein.",
+    "selectTypeCategoryAndAmount": "Bitte wähle Typ und Kategorie und gib einen Betrag ein."
+  },
+  "categories": {
+    "foodDining": "Essen & Restaurant",
+    "transportation": "Transport",
+    "shopping": "Einkaufen",
+    "entertainment": "Unterhaltung",
+    "billsUtilities": "Rechnungen & Nebenkosten",
+    "healthcare": "Gesundheit",
+    "travel": "Reisen"
+  },
+  "income": {
+    "salary": "Gehalt",
+    "freelance": "Freelance",
+    "investment": "Investition",
+    "business": "Geschäft",
+    "gift": "Geschenk"
+  },
+  "header": {
+    "title": "Finanzmanager",
+    "subtitle": "Einnahmen, Ausgaben und Budgets verwalten"
+}
+}

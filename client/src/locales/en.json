@@ -1,0 +1,115 @@
+{
+  "app": { "tagline": "Track Your Cash Flow" },
+  "common": {
+    "loading": "Loading...",
+    "pleaseWait": "Please wait...",
+    "somethingWentWrong": "Something went wrong. Please try again.",
+    "other": "Other"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "addTransactions": "Add Transactions",
+    "budgets": "Budgets",
+    "setBudgets": "Set Budgets",
+    "transactions": "Transactions",
+    "menu": "Menu"
+  },
+  "auth": {
+    "login": "Login",
+    "loginTitle": "Login to your account",
+    "createAccount": "Create account",
+    "createYourAccount": "Create your account",
+    "signUp": "Sign Up",
+    "fullName": "Full Name",
+    "email": "Email id",
+    "password": "Password",
+    "alreadyHaveAccount": "Already have an account?",
+    "dontHaveAccount": "Don't have an account?",
+    "loginHere": "Login here",
+    "logout": "Logout",
+    "notSignedIn": "Not signed in",
+    "signedInAs": "Signed in as"
+  },
+  "common": { "noDataTitle": "No data yet" },
+  "dashboard": {
+    "title": "Dashboard",
+    "totalBalance": "Total Balance",
+    "monthlyIncome": "Monthly Income",
+    "monthlyExpenses": "Monthly Expenses",
+    "savingsRate": "Savings Rate",
+    "incomeVsExpenses": "Income vs Expenses",
+    "subtitle": "Overview of your finances",
+    "addFirstTransaction": "Add Transaction",
+    "emptyTitle": "Start tracking your finances",
+    "emptyDesc": "Add your first transaction to see insights and charts.",
+    "noYearData": "No yearly summary yet. Add transactions to generate charts.",
+    "noCategoryData": "No category breakdown yet. Add expenses to see distribution.",
+    "insightsSubtitle": "Monthly overview",
+    "categoriesSubtitle": "Distribution by category"
+  },
+  "transactions": {
+    "addTransactions": "Add Transactions",
+    "type": "Type",
+    "amount": "Amount",
+    "category": "Category",
+    "description": "Description",
+    "descriptionPlaceholder": "Transaction description",
+    "selectCategory": "Select category...",
+    "searchPlaceholder": "Search transactions...",
+    "filter": "Filter Transactions",
+    "allTypes": "All Types",
+    "income": "Income",
+    "expense": "Expense",
+    "add": "Add",
+    "history": "Transaction History",
+    "empty": "No transactions found.",
+    "sortDate": "Date",
+    "sortAmount": "Amount",
+    "exportCsv": "Export CSV",
+    "reset": "Reset",
+    "results": "Results",
+    "allCategories": "All Categories",
+    "page": "Page",
+    "first": "First",
+    "prev": "Prev",
+    "next": "Next",
+    "last": "Last",
+    "emptyHint": "Try adjusting filters, or add a new transaction."
+  },
+  "budgets": {
+    "totalBudget": "Total Budget",
+    "totalSpent": "Total Spent",
+    "remaining": "Remaining",
+    "categoriesTitle": "Budget Categories",
+    "expenseCategoriesTitle": "Expense Categories",
+    "setMonthlyBudget": "Set Monthly Budget",
+    "monthlyBudget": "Monthly Budget",
+    "setBudget": "Set Budget",
+    "monthlyBudgets": "Monthly Budgets"
+  },
+  "validation": {
+    "selectCategoryAndBudget": "Please select a category and enter a budget.",
+    "selectTypeCategoryAndAmount": "Please select a type, category and enter an amount."
+  },
+  "categories": {
+    "foodDining": "Food & Dining",
+    "transportation": "Transportation",
+    "shopping": "Shopping",
+    "entertainment": "Entertainment",
+    "billsUtilities": "Bills & Utilities",
+    "healthcare": "Healthcare",
+    "travel": "Travel"
+  },
+  "income": {
+    "salary": "Salary",
+    "freelance": "Freelance",
+    "investment": "Investment",
+    "business": "Business",
+    "gift": "Gift"
+  },
+    "header": {
+    "title": "Finance Manager",
+    "subtitle": "Track income, expenses, and budgets"
+}
+}
+
