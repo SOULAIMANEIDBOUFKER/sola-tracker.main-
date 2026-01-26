@@ -12,15 +12,35 @@ dotenv.config();
 connectDB();
 
 const app = express();
+
+ 
+app.set('trust proxy', 1);
+
 app.use(cookieParser());
 
-app.use(cors({
-  origin: [
-    'http://localhost:5173',
-    'https://personal-finance-manager-nine.vercel.app'
-  ],
-  credentials: true
-}));
+const allowedOrigins = [
+  'http://localhost:5173',
+  'https://sola-tracker-main.vercel.app'
+];
+
+app.use(
+  cors({
+    origin: function (origin, callback) {
+      if (!origin) return callback(null, true);
+
+      if (allowedOrigins.includes(origin)) {
+        return callback(null, true);
+      }
+
+      return callback(new Error(`CORS blocked: ${origin}`));
+    },
+    credentials: true,
+    methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
+    allowedHeaders: ['Content-Type', 'Authorization']
+  })
+);
+
+app.options('*', cors());
 
 app.use(express.json());
 
