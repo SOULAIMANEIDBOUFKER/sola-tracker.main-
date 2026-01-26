@@ -1,52 +1,50 @@
-import express from 'express';
-import dotenv from 'dotenv';
-import connectDB from './config/db.js';
-import authRoutes from './routes/authRoutes.js';
-import transactionRoutes from './routes/transactionRoutes.js';
-import budgetRoutes from './routes/budgetRoutes.js';
-import auth from './middleware/authMiddleware.js';
-import cors from 'cors';
-import cookieParser from 'cookie-parser';
+import express from "express";
+import dotenv from "dotenv";
+import connectDB from "./config/db.js";
+import authRoutes from "./routes/authRoutes.js";
+import transactionRoutes from "./routes/transactionRoutes.js";
+import budgetRoutes from "./routes/budgetRoutes.js";
+import auth from "./middleware/authMiddleware.js";
+import cors from "cors";
+import cookieParser from "cookie-parser";
 
 dotenv.config();
 connectDB();
 
 const app = express();
 
- 
-app.set('trust proxy', 1);
+app.set("trust proxy", 1);
 
 app.use(cookieParser());
-
-const allowedOrigins = [
-  'http://localhost:5173',
-  'https://sola-tracker-main.vercel.app'
-];
-
-app.use(
-  cors({
-    origin: function (origin, callback) {
-      if (!origin) return callback(null, true);
-
-      if (allowedOrigins.includes(origin)) {
-        return callback(null, true);
-      }
-
-      return callback(new Error(`CORS blocked: ${origin}`));
-    },
-    credentials: true,
-    methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
-    allowedHeaders: ['Content-Type', 'Authorization']
-  })
-);
-
-app.options('*', cors());
-
 app.use(express.json());
 
-app.use('/api/auth', authRoutes);
-app.use('/api/transactions', auth, transactionRoutes);
-app.use('/api/budgets', auth, budgetRoutes);
+const allowedOrigins = [
+  "http://localhost:5173",
+  "https://sola-tracker-main.vercel.app"
+];
+
+const corsOptions = {
+  origin: function (origin, cb) {
+    if (!origin) return cb(null, true);
+
+    if (allowedOrigins.includes(origin)) {
+      return cb(null, true);
+    }
+
+    return cb(new Error("CORS blocked: " + origin));
+  },
+  credentials: true,
+  methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+  allowedHeaders: ["Content-Type", "Authorization"]
+};
+
+app.use(cors(corsOptions));
+
+app.options(/.*/, cors(corsOptions));
+
+app.use("/api/auth", authRoutes);
+app.use("/api/transactions", auth, transactionRoutes);
+app.use("/api/budgets", auth, budgetRoutes);
 
 const PORT = process.env.PORT || 5000;
 
